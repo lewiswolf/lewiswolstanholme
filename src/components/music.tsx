@@ -12,7 +12,6 @@ export default function Music(): JSX.Element {
 	return (
 		<main className='music'>
 			<GridFromJSON
-				json={albums}
 				cell={(obj: AlbumJSON, i: number): JSX.Element => (
 					<button
 						aria-label={`Listen to ${obj.title}.`}
@@ -32,6 +31,7 @@ export default function Music(): JSX.Element {
 						<img alt={`Album artwork for ${obj.title}.`} height={280} src={obj.img} tabIndex={-1} width={280} />
 					</button>
 				)}
+				json={albums}
 			/>
 		</main>
 	)

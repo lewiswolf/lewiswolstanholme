@@ -1,6 +1,6 @@
 export type AlbumJSON = {
-	link: string
 	img: string
+	link: string
 	title: string
 }
 

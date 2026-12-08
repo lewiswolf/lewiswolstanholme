@@ -1,4 +1,5 @@
 // biome-ignore-all lint/nursery/noUnsafeIframeSandbox : youtube / vimeo embeds do not work without allow-scripts + allow-same-origin
+// biome-ignore-all lint/suspicious/noNestedPromises : nested promise is used to fetch README.md when readme.md does not exist
 /* eslint-disable @eslint-react/dom-no-unsafe-iframe-sandbox */
 
 // dependencies

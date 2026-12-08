@@ -26,8 +26,8 @@ export const Navi: FC<{ pages: string[] }> = ({ pages }) => {
 					ariaLabel='Navigation Menu'
 					items={pages.slice(1).map((page) => page.slice(1))}
 					onClick={_onClick}
-					spacing={20.5}
 					setValue={location && pages.includes(location) ? pages.indexOf(location) : 0}
+					spacing={20.5}
 				/>
 				<NaviCable role='img' />
 				<MaxObject text='Lewis Wolstanholme' />
